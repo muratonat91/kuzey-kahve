@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: light;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  /* Warm focus outlines */
+  *:focus-visible {
+    outline: 2px solid #b45309;
+    outline-offset: 2px;
+  }
+}
+
+/* Steam rise animation for coffee SVG */
+@keyframes steamRise {
+  0% {
+    transform: translateY(0) scaleX(1);
+    opacity: 0.15;
+  }
+  50% {
+    transform: translateY(-8px) scaleX(1.15);
+    opacity: 0.65;
+  }
+  100% {
+    transform: translateY(-18px) scaleX(1.3);
+    opacity: 0;
+  }
+}
+
+.animate-steam-1 {
+  animation: steamRise 3s ease-in-out infinite;
+}
+
+.animate-steam-2 {
+  animation: steamRise 3.5s ease-in-out infinite 0.75s;
+}
+
+.animate-steam-3 {
+  animation: steamRise 2.8s ease-in-out infinite 1.5s;
+}
